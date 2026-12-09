@@ -8,7 +8,6 @@ render_brand.py. Characters are simple original SVGs in brand colours.
   python3 video_example.py          # full render to cx-usecase.mp4
 """
 import asyncio, subprocess, sys, os
-import asyncio, subprocess, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render_brand as rb
 from playwright.async_api import async_playwright
